@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "jane-austen",
+    "name": "Jane Austen",
+    "bio": "Jane Austen (1775-1817) was an English novelist known for her sharp social commentary and wit. Her works explore themes of love, family, and class in Regency-era England, and remain among the most beloved in the English language.",
+    "photo": "/authors/jane-austen.jpg",
+    "quote": "I declare after all there is no enjoyment like reading!"
+  },
+  {
+    "slug": "herman-melville",
+    "name": "Herman Melville",
+    "bio": "Herman Melville (1819-1891) was an American novelist and poet best known for his whaling novel Moby-Dick. Though underappreciated in his lifetime, he is now considered one of the great American authors.",
+    "photo": "/authors/herman-melville.jpg",
+    "quote": "It is better to fail in originality than to succeed in imitation."
+  },
+  {
+    "slug": "mary-shelley",
+    "name": "Mary Shelley",
+    "bio": "Mary Shelley (1797-1851) was an English novelist who created one of the first works of science fiction. She wrote Frankenstein at just 18 years old, forever changing the landscape of literature.",
+    "photo": "/authors/mary-shelley.jpg",
+    "quote": "Beware; for I am fearless, and therefore powerful."
+  },
+  {
+    "slug": "bram-stoker",
+    "name": "Bram Stoker",
+    "bio": "Bram Stoker (1847-1912) was an Irish author best known for his Gothic horror novel Dracula, which has spawned countless adaptations and remains a cornerstone of horror fiction.",
+    "photo": "/authors/bram-stoker.jpg",
+    "quote": "We learn from failure, not from success!"
+  },
+  {
+    "slug": "arthur-conan-doyle",
+    "name": "Arthur Conan Doyle",
+    "bio": "Sir Arthur Conan Doyle (1859-1930) was a British writer and physician who created the iconic detective Sherlock Holmes. His mystery stories set the standard for the detective fiction genre.",
+    "photo": "/authors/arthur-conan-doyle.jpg",
+    "quote": "When you have eliminated the impossible, whatever remains, however improbable, must be the truth."
+  },
+  {
+    "slug": "charlotte-bronte",
+    "name": "Charlotte Bront\u00eb",
+    "bio": "Charlotte Bront\u00eb (1816-1855) was an English novelist and poet, best known for Jane Eyre. Along with her sisters Emily and Anne, she is considered one of the most important authors of the Victorian era.",
+    "photo": "/authors/charlotte-bronte.jpg",
+    "quote": "I am no bird; and no net ensnares me."
+  },
+  {
+    "slug": "h-g-wells",
+    "name": "H.G. Wells",
+    "bio": "Herbert George Wells (1866-1946) was an English writer known as the 'father of science fiction.' His imaginative novels anticipated many scientific developments including time travel, alien invasion, and genetic engineering.",
+    "photo": "/authors/h-g-wells.jpg",
+    "quote": "If we don\u2019t end war, war will end us."
+  },
+  {
+    "slug": "lewis-carroll",
+    "name": "Lewis Carroll",
+    "bio": "Lewis Carroll (1832-1898) was the pen name of Charles Lutwidge Dodgson, an English author, mathematician, and photographer. His Alice books are among the most quoted and referenced works in English literature.",
+    "photo": "/authors/lewis-carroll.jpg",
+    "quote": "Imagination is the only weapon in the war against reality."
+  },
+  {
+    "slug": "robert-louis-stevenson",
+    "name": "Robert Louis Stevenson",
+    "bio": "Robert Louis Stevenson (1850-1894) was a Scottish novelist, essayist, and travel writer. His adventure stories and psychological tales continue to captivate readers across generations.",
+    "photo": "/authors/robert-louis-stevenson.jpg",
+    "quote": "Don\u2019t judge each day by the harvest you reap but by the seeds that you plant."
+  },
+  {
+    "slug": "f-scott-fitzgerald",
+    "name": "F. Scott Fitzgerald",
+    "bio": "F. Scott Fitzgerald (1896-1940) was an American novelist and short story writer, widely regarded as one of the greatest writers of the twentieth century. His work defined the spirit of the Jazz Age.",
+    "photo": "/authors/f-scott-fitzgerald.jpg",
+    "quote": "So we beat on, boats against the current, borne back ceaselessly into the past."
+  },
+  {
+    "slug": "emily-bronte",
+    "name": "Emily Bront\u00eb",
+    "bio": "Emily Bront\u00eb (1818-1848) was an English novelist and poet best known for her only novel, Wuthering Heights, now considered a classic of English literature despite initial mixed reviews.",
+    "photo": "/authors/emily-bronte.jpg",
+    "quote": "Whatever our souls are made of, his and mine are the same."
+  },
+  {
+    "slug": "jack-london",
+    "name": "Jack London",
+    "bio": "Jack London (1876-1916) was an American novelist and journalist known for his adventure fiction set in the wilderness. His vivid storytelling brought the natural world to life for millions of readers.",
+    "photo": "/authors/jack-london.jpg",
+    "quote": "The proper function of man is to live, not to exist."
+  },
+  {
+    "slug": "edgar-allan-poe",
+    "name": "Edgar Allan Poe",
+    "bio": "Edgar Allan Poe (1809-1849) was an American writer, poet, and literary critic, considered the inventor of the detective fiction genre. His tales of mystery and the macabre remain influential across all media.",
+    "photo": "/authors/edgar-allan-poe.jpg",
+    "quote": "All that we see or seem is but a dream within a dream."
+  },
+  {
+    "slug": "walt-whitman",
+    "name": "Walt Whitman",
+    "bio": "Walt Whitman (1819-1892) was an American poet and essayist whose work Leaves of Grass broke new ground in American literature with its free verse form and celebration of democracy and the human body.",
+    "photo": "/authors/walt-whitman.jpg",
+    "quote": "I contain multitudes."
+  },
+  {
+    "slug": "l-frank-baum",
+    "name": "L. Frank Baum",
+    "bio": "L. Frank Baum (1856-1919) was an American author best known for creating the magical Land of Oz. His beloved stories have inspired countless adaptations and continue to enchant readers of all ages.",
+    "photo": "/authors/l-frank-baum.jpg",
+    "quote": "No thief, however skillful, can rob one of knowledge, and that is why knowledge is the best and safest treasure to acquire."
+  },
+  {
+    "slug": "j-m-barrie",
+    "name": "J.M. Barrie",
+    "bio": "Sir James Matthew Barrie (1860-1937) was a Scottish novelist and playwright, best known for creating Peter Pan. His timeless tale of the boy who wouldn't grow up has become a cultural touchstone.",
+    "photo": "/authors/j-m-barrie.jpg",
+    "quote": "All the world is made of faith, and trust, and pixie dust."
+  },
+  {
+    "slug": "henry-david-thoreau",
+    "name": "Henry David Thoreau",
+    "bio": "Henry David Thoreau (1817-1862) was an American essayist, poet, and philosopher known for his experiment in simple living at Walden Pond. His writings on nature and civil disobedience have influenced generations.",
+    "photo": "/authors/henry-david-thoreau.jpg",
+    "quote": "Go confidently in the direction of your dreams. Live the life you have imagined."
+  },
+  {
+    "slug": "sun-tzu",
+    "name": "Sun Tzu",
+    "bio": "Sun Tzu (544-496 BC) was a Chinese military strategist and philosopher, traditionally credited as the author of The Art of War. His teachings on strategy and leadership remain studied worldwide.",
+    "photo": "/authors/sun-tzu.jpg",
+    "quote": "In the midst of chaos, there is also opportunity."
+  },
+  {
+    "slug": "wilkie-collins",
+    "name": "Wilkie Collins",
+    "bio": "Wilkie Collins (1824-1889) was an English novelist and playwright known for pioneering the mystery and sensation novel genres. The Moonstone is widely considered the first modern detective novel in English.",
+    "photo": "/authors/wilkie-collins.jpg",
+    "quote": "The best men are not consistent in good\u2014why should the worst men be consistent in evil?"
+  },
+  {
+    "slug": "daniel-defoe",
+    "name": "Daniel Defoe",
+    "bio": "Daniel Defoe (1660-1731) was an English trader, writer, and journalist, widely credited with pioneering the English novel. Robinson Crusoe is often called the first English novel and remains a masterpiece of adventure literature.",
+    "photo": "/authors/daniel-defoe.jpg",
+    "quote": "The soul is placed in the body like a rough diamond, and must be polished, or the luster of it will never appear."
+  },
+  {
+    "slug": "jules-verne",
+    "name": "Jules Verne",
+    "bio": "Jules Verne (1828-1905) was a French novelist, poet, and playwright who pioneered the science fiction genre. His imaginative tales of exploration and invention anticipated many real-world scientific achievements.",
+    "photo": "/authors/jules-verne.jpg",
+    "quote": "Anything one man can imagine, other men can make real."
+  },
+  {
+    "slug": "leo-tolstoy",
+    "name": "Leo Tolstoy",
+    "bio": "Leo Tolstoy (1828-1910) was a Russian writer widely regarded as one of the greatest authors of all time. His epic novels explore themes of love, war, faith, and the meaning of life.",
+    "photo": "/authors/leo-tolstoy.jpg",
+    "quote": "Everyone thinks of changing the world, but no one thinks of changing himself."
+  },
+  {
+    "slug": "emily-dickinson",
+    "name": "Emily Dickinson",
+    "bio": "Emily Dickinson (1830-1886) was an American poet known for her innovative use of form and syntax. Though most of her nearly 1,800 poems were published posthumously, she is now regarded as one of America's greatest poets.",
+    "photo": "/authors/emily-dickinson.jpg",
+    "quote": "I dwell in Possibility."
+  },
+  {
+    "slug": "henry-james",
+    "name": "Henry James",
+    "bio": "Henry James (1843-1916) was an American-British author regarded as a key transitional figure between literary realism and literary modernism. His novellas and ghost stories remain compelling explorations of consciousness and morality.",
+    "photo": "/authors/henry-james.jpg",
+    "quote": "It\u2019s time to start living the life you\u2019ve imagined."
+  }
+]

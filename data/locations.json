@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "downtown",
+    "name": "ACME Downtown",
+    "address": "742 Evergreen Terrace, Suite 100",
+    "city": "Bookville, CA 90210",
+    "hours": "Mon-Sat: 9am-9pm, Sun: 10am-6pm",
+    "phone": "(555) 123-4567"
+  },
+  {
+    "slug": "riverside",
+    "name": "ACME Riverside",
+    "address": "1600 Pennsylvania Ave NW",
+    "city": "Bookville, CA 90211",
+    "hours": "Mon-Fri: 10am-8pm, Sat-Sun: 10am-6pm",
+    "phone": "(555) 234-5678"
+  },
+  {
+    "slug": "parkside",
+    "name": "ACME Parkside",
+    "address": "221B Baker Street",
+    "city": "Bookville, CA 90212",
+    "hours": "Daily: 8am-10pm",
+    "phone": "(555) 345-6789"
+  }
+]

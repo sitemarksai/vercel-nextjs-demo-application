@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "staff-picks",
+    "name": "Staff Picks",
+    "description": "Hand-selected favorites from the ACME Co. team. These are the books we press into the hands of every friend, family member, and unsuspecting stranger who walks through our doors.",
+    "icon": "Heart"
+  },
+  {
+    "slug": "new-arrivals",
+    "name": "New Arrivals",
+    "description": "Fresh additions to our shelves. Just because these books are centuries old doesn't mean they can't be new to us (and maybe to you too).",
+    "icon": "Sparkles"
+  },
+  {
+    "slug": "bestsellers",
+    "name": "Bestsellers",
+    "description": "The books flying off our shelves fastest. Timeless titles that readers keep coming back to, generation after generation.",
+    "icon": "TrendingUp"
+  },
+  {
+    "slug": "award-winners",
+    "name": "Award Winners",
+    "description": "Books that have stood the test of time and earned recognition as some of the finest works ever written. Literary excellence at its peak.",
+    "icon": "Trophy"
+  },
+  {
+    "slug": "hidden-gems",
+    "name": "Hidden Gems",
+    "description": "Underappreciated masterpieces that deserve more love. These books might not be the first ones you think of, but they'll stay with you long after the last page.",
+    "icon": "Gem"
+  },
+  {
+    "slug": "seasonal-reads",
+    "name": "Seasonal Reads",
+    "description": "Perfect picks for the current season. Whether you're reading on the beach or by the fireplace, we've got you covered.",
+    "icon": "Sun"
+  }
+]

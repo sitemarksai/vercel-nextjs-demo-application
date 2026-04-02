@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What are your store hours?",
+    "answer": "Hours vary by location. Our Downtown store is open Mon-Sat 9am-9pm and Sun 10am-6pm. Riverside is open Mon-Fri 10am-8pm and Sat-Sun 10am-6pm. Parkside is open daily 8am-10pm."
+  },
+  {
+    "question": "Do you offer online ordering?",
+    "answer": "We're currently a browse-and-discover experience! Visit any of our three locations to pick up your next great read. We believe there's nothing quite like holding a book in your hands before you buy it."
+  },
+  {
+    "question": "How do I join a book club?",
+    "answer": "Just show up! Our book clubs are free and open to everyone. Check our Events page for upcoming meetings. No registration required — just bring your enthusiasm and your copy of the book."
+  },
+  {
+    "question": "Do you host private events?",
+    "answer": "Yes! All three locations are available for private events including book launches, author readings, corporate team-building, and birthday parties. Contact us for availability and pricing."
+  },
+  {
+    "question": "Can I suggest a book for the store?",
+    "answer": "Absolutely! We love hearing from our community. Use the contact form or talk to any staff member. If we add your suggestion to our collection, you'll get a 10% discount on your next purchase."
+  },
+  {
+    "question": "Do you buy used books?",
+    "answer": "We accept gently used books in good condition at our Downtown location. Bring them in during regular hours and our staff will assess them. We offer store credit for accepted titles."
+  },
+  {
+    "question": "Is there a loyalty program?",
+    "answer": "Yes! Our ACME Readers Club is free to join. Earn a stamp for every book you purchase, and after 10 stamps, your next book is on us. Ask any cashier to get started."
+  },
+  {
+    "question": "Do you offer gift cards?",
+    "answer": "Gift cards are available in any amount at all three locations. They never expire and can be used at any ACME Co. Bookstore. The perfect gift for the reader in your life!"
+  }
+]

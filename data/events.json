@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "austen-book-club",
+    "title": "Jane Austen Book Club: Pride and Prejudice",
+    "date": "2026-04-15T18:30:00",
+    "description": "Join us for a lively discussion of Austen's most beloved novel. Bring your favorite Mr. Darcy moments and your hottest takes on the Bennet family. Tea and scones provided.",
+    "location": "downtown",
+    "type": "bookclub"
+  },
+  {
+    "slug": "gothic-horror-night",
+    "title": "Gothic Horror Reading Night",
+    "date": "2026-04-22T19:00:00",
+    "description": "An evening of dramatic readings from Dracula, Frankenstein, and The Turn of the Screw. Candles, atmosphere, and chills guaranteed. Not recommended for the faint of heart.",
+    "location": "riverside",
+    "type": "reading"
+  },
+  {
+    "slug": "adventure-authors-panel",
+    "title": "Great Adventures: A Panel Discussion",
+    "date": "2026-05-03T14:00:00",
+    "description": "Our staff discusses the adventure novels that shaped the genre — from Robinson Crusoe to The Call of the Wild. Interactive audience Q&A included.",
+    "location": "downtown",
+    "type": "reading"
+  },
+  {
+    "slug": "poetry-open-mic",
+    "title": "Poetry Open Mic: Whitman & Dickinson",
+    "date": "2026-05-10T17:00:00",
+    "description": "Read your favorite poems by Whitman, Dickinson, or share your own original work inspired by the greats. All skill levels welcome. Sign-up starts at 4:30 PM.",
+    "location": "parkside",
+    "type": "workshop"
+  },
+  {
+    "slug": "mystery-night",
+    "title": "Mystery Night: Solve the Case",
+    "date": "2026-05-17T19:00:00",
+    "description": "Put your detective skills to the test in our interactive mystery event. Teams will work through clues inspired by Sherlock Holmes and Auguste Dupin. Prizes for the first team to crack the case!",
+    "location": "downtown",
+    "type": "workshop"
+  },
+  {
+    "slug": "childrens-story-hour",
+    "title": "Children's Story Hour: Wonderland Edition",
+    "date": "2026-05-24T10:00:00",
+    "description": "A magical morning of readings from Alice in Wonderland, Peter Pan, and The Wizard of Oz. Costumes encouraged! Crafts and activities for ages 4-10.",
+    "location": "parkside",
+    "type": "reading"
+  }
+]
