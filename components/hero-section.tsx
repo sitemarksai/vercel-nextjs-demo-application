@@ -21,15 +21,11 @@ export function HeroSection() {
             cozy locations. Discover your next favorite book with ACME Co.
           </p>
           <div className="mt-10 flex items-center justify-center gap-4">
-            <Button asChild size="lg">
-              <Link href="/books">
+            <Button size="lg" render={<Link href="/books" />}>
                 Browse Collection
                 <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
             </Button>
-            <Button asChild variant="outline" size="lg">
-              <Link href="/collections">Curated Lists</Link>
-            </Button>
+            <Button variant="outline" size="lg" render={<Link href="/collections" />}>Curated Lists</Button>
           </div>
         </div>
       </div>

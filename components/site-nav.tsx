@@ -44,10 +44,8 @@ export function SiteNav() {
         <div className="flex items-center gap-2 md:hidden">
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" aria-label="Open menu">
+            <SheetTrigger render={<Button variant="ghost" size="icon" aria-label="Open menu" />}>
                 <Menu className="h-5 w-5" />
-              </Button>
             </SheetTrigger>
             <SheetContent side="right">
               <SheetTitle className="font-heading">Menu</SheetTitle>

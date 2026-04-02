@@ -23,7 +23,7 @@ export default async function FAQPage() {
         subtitle="Everything you need to know about ACME Co."
       />
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-        <Accordion type="single" collapsible className="w-full">
+        <Accordion className="w-full">
           {faq.map((entry, index) => (
             <AccordionItem key={index} value={`item-${index}`}>
               <AccordionTrigger className="font-heading text-left">

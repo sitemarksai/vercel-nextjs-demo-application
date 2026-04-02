@@ -67,11 +67,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </div>
 
         <div className="mt-12">
-          <Button variant="outline" asChild>
-            <Link href="/blog">
+          <Button variant="outline" render={<Link href="/blog" />}>
               <ArrowLeft className="mr-2 h-4 w-4" />
               All Posts
-            </Link>
           </Button>
         </div>
       </article>

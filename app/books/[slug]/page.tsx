@@ -116,11 +116,9 @@ export default async function BookDetailPage({ params }: BookDetailPageProps) {
             </div>
 
             <div className="mt-8">
-              <Button variant="outline" asChild>
-                <Link href="/books">
+              <Button variant="outline" render={<Link href="/books" />}>
                   <ArrowLeft className="mr-2 h-4 w-4" />
                   Back to Catalog
-                </Link>
               </Button>
             </div>
           </div>

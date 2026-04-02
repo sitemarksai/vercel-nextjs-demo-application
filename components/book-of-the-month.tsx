@@ -48,9 +48,7 @@ export function BookOfTheMonth({ book, authorName }: BookOfTheMonthProps) {
               {book.bookOfTheMonth.blurb}
             </p>
             <div className="mt-6">
-              <Button asChild>
-                <Link href={`/books/${book.slug}`}>Read More</Link>
-              </Button>
+              <Button render={<Link href={`/books/${book.slug}`} />}>Read More</Button>
             </div>
           </div>
         </div>

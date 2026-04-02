@@ -57,7 +57,7 @@ export default async function BooksPage({ searchParams }: BooksPageProps) {
             {result.totalPages > 1 && (
               <div className="mt-8 flex items-center justify-center gap-2">
                 {page > 1 && (
-                  <Button variant="outline" asChild>
+                  <Button variant="outline" render={
                     <Link
                       href={`/books?${new URLSearchParams({
                         ...(q ? { q } : {}),
@@ -65,16 +65,16 @@ export default async function BooksPage({ searchParams }: BooksPageProps) {
                         sort,
                         page: String(page - 1),
                       }).toString()}`}
-                    >
+                    />
+                  }>
                       Previous
-                    </Link>
                   </Button>
                 )}
                 <span className="text-sm text-muted-foreground">
                   Page {result.page} of {result.totalPages}
                 </span>
                 {page < result.totalPages && (
-                  <Button variant="outline" asChild>
+                  <Button variant="outline" render={
                     <Link
                       href={`/books?${new URLSearchParams({
                         ...(q ? { q } : {}),
@@ -82,9 +82,9 @@ export default async function BooksPage({ searchParams }: BooksPageProps) {
                         sort,
                         page: String(page + 1),
                       }).toString()}`}
-                    >
+                    />
+                  }>
                       Next
-                    </Link>
                   </Button>
                 )}
               </div>
