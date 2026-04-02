@@ -11,7 +11,6 @@ import {
   getBookOfTheMonth,
   getBooksByCollection,
   getEvents,
-  getGenres,
   getLocations,
 } from "@/lib/data"
 
@@ -50,7 +49,6 @@ export default async function HomePage() {
     staffPicks,
     newArrivals,
     events,
-    genres,
     locations,
   ] = await Promise.all([
     getBooks(),
@@ -59,7 +57,6 @@ export default async function HomePage() {
     getBooksByCollection("staff-picks"),
     getBooksByCollection("new-arrivals"),
     getEvents(),
-    getGenres(),
     getLocations(),
   ])
 
