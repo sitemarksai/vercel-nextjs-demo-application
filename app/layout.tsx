@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   },
   description:
     "Your neighborhood bookstore, reimagined. Curated collections of timeless classics and hidden gems.",
+  robots: {
+    index: false,
+    follow: false,
+  },
   openGraph: {
     title: "ACME Co. Bookstore",
     description:
